@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+*.log
+
+# Model files
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Images (generated/stored)
+backend/stored_images/
+backend/*.png
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
